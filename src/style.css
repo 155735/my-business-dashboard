@@ -1,4 +1,4 @@
-/* Business Dashboard Starter — the redesigned look (Oct 2026): white rounded cards on a light warm-grey
+/* Business Dashboard Starter — the redesigned look (Oct 2026): white rounded cards on a light blue
    canvas, the brand's 深酒红 wine for emphasis and a soft rose tint for selection, near-black
    pill buttons. Light only by design. Every text colour was checked for at least 4.5:1 contrast
    on the surface it sits on (2026-10-20); chart colours are the validated steps of the earlier look
@@ -11,7 +11,7 @@
   --brand-soft: #F3E1E8;   /* rose tint: selected menu item, the main figure's card */
   --brand-ink: #5A1A2B;    /* text on the rose tint (10:1) */
   --gold: #B8963E;         /* 古铜金: decoration only (the logo stripe) */
-  --page: #EFEDE9;         /* canvas behind the cards */
+  --page: #E3EEF9;         /* canvas behind the cards: light blue (浅蓝色) */
   --surface: #FFFFFF;      /* cards */
   --surface-2: #F5F3EF;    /* soft fill: hover, tracks, code, side panel items */
   --border: #E6E1DA;       /* hairlines */
